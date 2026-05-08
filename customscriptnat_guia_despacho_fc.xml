@@ -1,0 +1,10 @@
+<clientscript scriptid="customscriptnat_guia_despacho_fc">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>NAT | GUIA DESPACHO | FC</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteBundles/Guia de despacho/nat_guia_despacho_fc.js]</scriptfile>
+</clientscript>

@@ -1,0 +1,19 @@
+<status>
+  <objects>
+    <warnings/>
+    <summary>
+      <totalimportedcount>33</totalimportedcount>
+      <warningcount>0</warningcount>
+    </summary>
+  </objects>
+  <files>
+    <warnings/>
+    <summary>
+      <totalimportedcount>8</totalimportedcount>
+      <warningcount>0</warningcount>
+      <generalwarning>The imported bundle contains one or more files or folders outside of the /SuiteScripts, /Web Site Hosting Files, /Templates/E-mail Templates, and /Templates/Marketing Templates folders. All components must be moved into one of those folders to deploy the imported bundle.</generalwarning>
+    </summary>
+  </files>
+  <translations/>
+  <summary>Conversion finished successfully.</summary>
+</status>

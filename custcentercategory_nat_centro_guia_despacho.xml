@@ -1,0 +1,25 @@
+<centercategory scriptid="custcentercategory_nat_centro_guia_despacho">
+  <center>BASIC</center>
+  <centertab>BASICCENTERTRANSACTIONS</centertab>
+  <label>Despachos</label>
+  <links>
+    <link>
+      <linklabel>Guía de Carga</linklabel>
+      <linkobject>[scriptid=customrecord_nat_guia_carga]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Num. Control Guia</linklabel>
+      <linkobject>[scriptid=customrecord_nat_numcontrol]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+    <link>
+      <linklabel>Tabulador</linklabel>
+      <linkobject>[scriptid=customrecord_nat_tab]</linkobject>
+      <linktasktype>LIST</linktasktype>
+      <shortlist>F</shortlist>
+    </link>
+  </links>
+</centercategory>

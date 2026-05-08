@@ -1,0 +1,25 @@
+<suitelet scriptid="customscript_nat_guia_despacho_ss">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>NAT | GUIA DESPACHO | SS</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteBundles/Guia de despacho/nat_guia_despacho_ss.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_nat_guia_despacho_ss">
+      <allemployees>F</allemployees>
+      <allpartners>F</allpartners>
+      <allroles>T</allroles>
+      <audslctrole></audslctrole>
+      <eventtype></eventtype>
+      <isdeployed>T</isdeployed>
+      <isonline>F</isonline>
+      <loglevel>DEBUG</loglevel>
+      <runasrole>ADMINISTRATOR</runasrole>
+      <status>RELEASED</status>
+      <title>NAT | GUIA DESPACHO | SS</title>
+    </scriptdeployment>
+  </scriptdeployments>
+</suitelet>

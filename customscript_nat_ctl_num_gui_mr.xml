@@ -1,0 +1,29 @@
+<mapreducescript scriptid="customscript_nat_ctl_num_gui_mr">
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>NAT | ACT CONTROL NUM GUIA | MR</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <scriptfile>[/SuiteBundles/Guia de despacho/nat_ctl_num_gui_mr.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_nat_ctl_num_gui_mr">
+      <buffersize>1</buffersize>
+      <concurrencylimit>1</concurrencylimit>
+      <isdeployed>T</isdeployed>
+      <loglevel>DEBUG</loglevel>
+      <queueallstagesatonce>T</queueallstagesatonce>
+      <runasrole>ADMINISTRATOR</runasrole>
+      <status>SCHEDULED</status>
+      <title>NAT | ACT CONTROL NUM GUIA | MR</title>
+      <yieldaftermins>60</yieldaftermins>
+      <recurrence>
+        <everyweekday>
+          <repeat></repeat>
+          <startdate>2024-07-16</startdate>
+          <starttime>07:30:00Z</starttime>
+        </everyweekday>
+      </recurrence>
+    </scriptdeployment>
+  </scriptdeployments>
+</mapreducescript>

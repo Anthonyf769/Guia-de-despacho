@@ -1,0 +1,24 @@
+<customlist scriptid="customlist_krv_status_guia">
+  <description></description>
+  <isinactive>F</isinactive>
+  <isordered>T</isordered>
+  <name>Estatus Guia</name>
+  <customvalues>
+    <customvalue scriptid="val_2209856_6910621_sb1_291">
+      <isinactive>F</isinactive>
+      <value>Pendiente de aprobación</value>
+    </customvalue>
+    <customvalue scriptid="val_2209857_6910621_sb1_195">
+      <isinactive>F</isinactive>
+      <value>Pendiente por liquidar</value>
+    </customvalue>
+    <customvalue scriptid="val_2209858_6910621_sb1_316">
+      <isinactive>F</isinactive>
+      <value>Liquidada</value>
+    </customvalue>
+    <customvalue scriptid="val_2209859_6910621_sb1_872">
+      <isinactive>F</isinactive>
+      <value>Anulada</value>
+    </customvalue>
+  </customvalues>
+</customlist>

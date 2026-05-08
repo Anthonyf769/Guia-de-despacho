@@ -1,0 +1,24 @@
+<customlist scriptid="customlist_nat_list_estatus_guia_ped">
+  <description></description>
+  <isinactive>F</isinactive>
+  <isordered>T</isordered>
+  <name>Estatus PED Guia</name>
+  <customvalues>
+    <customvalue scriptid="val_18689783_6910621_sb1_837">
+      <isinactive>F</isinactive>
+      <value>Pendiente de Guia</value>
+    </customvalue>
+    <customvalue scriptid="val_18689784_6910621_sb1_488">
+      <isinactive>F</isinactive>
+      <value>Pendiente de Aprobacion Guia</value>
+    </customvalue>
+    <customvalue scriptid="val_18689785_6910621_sb1_619">
+      <isinactive>F</isinactive>
+      <value>Pendiente de Liquidacion</value>
+    </customvalue>
+    <customvalue scriptid="val_18689786_6910621_sb1_302">
+      <isinactive>F</isinactive>
+      <value>Liquidada</value>
+    </customvalue>
+  </customvalues>
+</customlist>

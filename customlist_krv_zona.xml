@@ -1,0 +1,348 @@
+<customlist scriptid="customlist_krv_zona">
+  <description></description>
+  <isinactive>F</isinactive>
+  <isordered>T</isordered>
+  <name>ZONA</name>
+  <customvalues>
+    <customvalue scriptid="val_40236_6910621_542">
+      <isinactive>F</isinactive>
+      <value>APURE</value>
+    </customvalue>
+    <customvalue scriptid="val_40237_6910621_410">
+      <isinactive>F</isinactive>
+      <value>ARAGUA</value>
+    </customvalue>
+    <customvalue scriptid="val_40238_6910621_563">
+      <isinactive>F</isinactive>
+      <value>BARINAS</value>
+    </customvalue>
+    <customvalue scriptid="val_40239_6910621_817">
+      <isinactive>F</isinactive>
+      <value>BOLIVAR</value>
+    </customvalue>
+    <customvalue scriptid="val_40240_6910621_787">
+      <isinactive>F</isinactive>
+      <value>CARABOBO</value>
+    </customvalue>
+    <customvalue scriptid="val_40241_6910621_763">
+      <isinactive>F</isinactive>
+      <value>COJEDES</value>
+    </customvalue>
+    <customvalue scriptid="val_40242_6910621_879">
+      <isinactive>F</isinactive>
+      <value>DISTRITO CAPITAL</value>
+    </customvalue>
+    <customvalue scriptid="val_40243_6910621_480">
+      <isinactive>F</isinactive>
+      <value>FALCON</value>
+    </customvalue>
+    <customvalue scriptid="val_40244_6910621_329">
+      <isinactive>F</isinactive>
+      <value>GUARICO</value>
+    </customvalue>
+    <customvalue scriptid="val_40245_6910621_497">
+      <isinactive>F</isinactive>
+      <value>LA GUAIRA</value>
+    </customvalue>
+    <customvalue scriptid="val_40246_6910621_968">
+      <isinactive>F</isinactive>
+      <value>LARA</value>
+    </customvalue>
+    <customvalue scriptid="val_40247_6910621_496">
+      <isinactive>F</isinactive>
+      <value>MERIDA</value>
+    </customvalue>
+    <customvalue scriptid="val_40248_6910621_733">
+      <isinactive>F</isinactive>
+      <value>MIRANDA</value>
+    </customvalue>
+    <customvalue scriptid="val_40249_6910621_889">
+      <isinactive>F</isinactive>
+      <value>MONAGAS</value>
+    </customvalue>
+    <customvalue scriptid="val_40250_6910621_919">
+      <isinactive>F</isinactive>
+      <value>PORTUGUESA</value>
+    </customvalue>
+    <customvalue scriptid="val_40251_6910621_380">
+      <isinactive>F</isinactive>
+      <value>SUCRE</value>
+    </customvalue>
+    <customvalue scriptid="val_40252_6910621_370">
+      <isinactive>F</isinactive>
+      <value>TRUJILLO</value>
+    </customvalue>
+    <customvalue scriptid="val_40253_6910621_674">
+      <isinactive>F</isinactive>
+      <value>YARACUY</value>
+    </customvalue>
+    <customvalue scriptid="val_40254_6910621_162">
+      <isinactive>F</isinactive>
+      <value>ZULIA</value>
+    </customvalue>
+    <customvalue scriptid="val_58326_6910621_684">
+      <isinactive>F</isinactive>
+      <value>ANZOATEGUI</value>
+    </customvalue>
+    <customvalue scriptid="val_58360_6910621_976">
+      <isinactive>F</isinactive>
+      <value>NUEVA ESPARTA</value>
+    </customvalue>
+    <customvalue scriptid="val_58395_6910621_520">
+      <isinactive>F</isinactive>
+      <value>TACHIRA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596290_6910621_681">
+      <isinactive>F</isinactive>
+      <value>CARACAS</value>
+    </customvalue>
+    <customvalue scriptid="val_2596291_6910621_568">
+      <isinactive>F</isinactive>
+      <value>MARACAY</value>
+    </customvalue>
+    <customvalue scriptid="val_2596292_6910621_591">
+      <isinactive>F</isinactive>
+      <value>VALENCIA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596293_6910621_405">
+      <isinactive>F</isinactive>
+      <value>GUACARA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596294_6910621_314">
+      <isinactive>F</isinactive>
+      <value>TURMERO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596295_6910621_774">
+      <isinactive>F</isinactive>
+      <value>SAN JUAN DE LOS MORROS</value>
+    </customvalue>
+    <customvalue scriptid="val_2596296_6910621_700">
+      <isinactive>F</isinactive>
+      <value>EL HATILLO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596297_6910621_120">
+      <isinactive>F</isinactive>
+      <value>BARUTA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596298_6910621_828">
+      <isinactive>F</isinactive>
+      <value>NAGUANAGUA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596299_6910621_299">
+      <isinactive>F</isinactive>
+      <value>PUERTO CABELLO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596300_6910621_453">
+      <isinactive>F</isinactive>
+      <value>PETARE</value>
+    </customvalue>
+    <customvalue scriptid="val_2596301_6910621_563">
+      <isinactive>F</isinactive>
+      <value>MARACAIBO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596302_6910621_475">
+      <isinactive>F</isinactive>
+      <value>LA MORITA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596303_6910621_198">
+      <isinactive>F</isinactive>
+      <value>SANTA TERESA DEL TUY</value>
+    </customvalue>
+    <customvalue scriptid="val_2596304_6910621_100">
+      <isinactive>F</isinactive>
+      <value>MARGARITA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596305_6910621_299">
+      <isinactive>F</isinactive>
+      <value>BARCELONA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596306_6910621_654">
+      <isinactive>F</isinactive>
+      <value>PORLAMAR</value>
+    </customvalue>
+    <customvalue scriptid="val_2596307_6910621_298">
+      <isinactive>F</isinactive>
+      <value>LECHERIAS</value>
+    </customvalue>
+    <customvalue scriptid="val_2596308_6910621_276">
+      <isinactive>F</isinactive>
+      <value>SAN CRISTOBAL</value>
+    </customvalue>
+    <customvalue scriptid="val_2596309_6910621_595">
+      <isinactive>F</isinactive>
+      <value>CABUDARE</value>
+    </customvalue>
+    <customvalue scriptid="val_2596310_6910621_724">
+      <isinactive>F</isinactive>
+      <value>YARITAGUA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596311_6910621_596">
+      <isinactive>F</isinactive>
+      <value>CIUDAD GUAYANA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596312_6910621_276">
+      <isinactive>F</isinactive>
+      <value>VALERA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596313_6910621_293">
+      <isinactive>F</isinactive>
+      <value>PAMPATAR</value>
+    </customvalue>
+    <customvalue scriptid="val_2596314_6910621_777">
+      <isinactive>F</isinactive>
+      <value>BARRANCAS</value>
+    </customvalue>
+    <customvalue scriptid="val_2596315_6910621_359">
+      <isinactive>F</isinactive>
+      <value>MATURIN</value>
+    </customvalue>
+    <customvalue scriptid="val_2596316_6910621_714">
+      <isinactive>F</isinactive>
+      <value>GUAYANA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596317_6910621_972">
+      <isinactive>F</isinactive>
+      <value>PUERTO LA CRUZ</value>
+    </customvalue>
+    <customvalue scriptid="val_2596318_6910621_510">
+      <isinactive>F</isinactive>
+      <value>LOS GUAYOS</value>
+    </customvalue>
+    <customvalue scriptid="val_2596319_6910621_709">
+      <isinactive>F</isinactive>
+      <value>ACARIGUA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596320_6910621_254">
+      <isinactive>F</isinactive>
+      <value>BARQUISIMETO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596321_6910621_447">
+      <isinactive>F</isinactive>
+      <value>CABIMAS</value>
+    </customvalue>
+    <customvalue scriptid="val_2596322_6910621_490">
+      <isinactive>F</isinactive>
+      <value>VILLA DEL ROSARIO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596323_6910621_324">
+      <isinactive>F</isinactive>
+      <value>CATIA LA MAR</value>
+    </customvalue>
+    <customvalue scriptid="val_2596324_6910621_286">
+      <isinactive>F</isinactive>
+      <value>VARGAS</value>
+    </customvalue>
+    <customvalue scriptid="val_2596325_6910621_994">
+      <isinactive>F</isinactive>
+      <value>SAN JOAQUIN</value>
+    </customvalue>
+    <customvalue scriptid="val_2596326_6910621_222">
+      <isinactive>F</isinactive>
+      <value>YAGUA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596327_6910621_106">
+      <isinactive>F</isinactive>
+      <value>GUARENAS</value>
+    </customvalue>
+    <customvalue scriptid="val_2596328_6910621_867">
+      <isinactive>F</isinactive>
+      <value>TOCUYITO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596329_6910621_871">
+      <isinactive>F</isinactive>
+      <value>EL TIGRE</value>
+    </customvalue>
+    <customvalue scriptid="val_2596330_6910621_595">
+      <isinactive>F</isinactive>
+      <value>BEJUMA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596331_6910621_194">
+      <isinactive>F</isinactive>
+      <value>CAGUA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596332_6910621_741">
+      <isinactive>F</isinactive>
+      <value>CALABOZO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596333_6910621_778">
+      <isinactive>F</isinactive>
+      <value>SAN FELIPE</value>
+    </customvalue>
+    <customvalue scriptid="val_2596334_6910621_344">
+      <isinactive>F</isinactive>
+      <value>CUA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596335_6910621_674">
+      <isinactive>F</isinactive>
+      <value>TAMACA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596336_6910621_203">
+      <isinactive>F</isinactive>
+      <value>LOS TEQUES</value>
+    </customvalue>
+    <customvalue scriptid="val_2596337_6910621_829">
+      <isinactive>F</isinactive>
+      <value>MAIQUETIA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596338_6910621_526">
+      <isinactive>F</isinactive>
+      <value>LA VICTORIA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596339_6910621_122">
+      <isinactive>F</isinactive>
+      <value>PUNTO FIJO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596340_6910621_361">
+      <isinactive>F</isinactive>
+      <value>CARRIZAL</value>
+    </customvalue>
+    <customvalue scriptid="val_2596341_6910621_925">
+      <isinactive>F</isinactive>
+      <value>CORO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596342_6910621_360">
+      <isinactive>F</isinactive>
+      <value>EL LIMON</value>
+    </customvalue>
+    <customvalue scriptid="val_2596343_6910621_711">
+      <isinactive>F</isinactive>
+      <value>CHARALLAVE</value>
+    </customvalue>
+    <customvalue scriptid="val_2596344_6910621_961">
+      <isinactive>F</isinactive>
+      <value>VALLE DE LA PASCUA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596345_6910621_308">
+      <isinactive>F</isinactive>
+      <value>CUMANA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596346_6910621_124">
+      <isinactive>F</isinactive>
+      <value>SAN FERNANDO DE APURE</value>
+    </customvalue>
+    <customvalue scriptid="val_2596347_6910621_307">
+      <isinactive>F</isinactive>
+      <value>BIRUACA</value>
+    </customvalue>
+    <customvalue scriptid="val_2596348_6910621_777">
+      <isinactive>F</isinactive>
+      <value>SAN DIEGO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596349_6910621_935">
+      <isinactive>F</isinactive>
+      <value>PALO NEGRO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596350_6910621_879">
+      <isinactive>F</isinactive>
+      <value>CARUPANO</value>
+    </customvalue>
+    <customvalue scriptid="val_2596351_6910621_307">
+      <isinactive>F</isinactive>
+      <value>GUATIRE</value>
+    </customvalue>
+    <customvalue scriptid="val_2596352_6910621_559">
+      <isinactive>F</isinactive>
+      <value>EJIDO</value>
+    </customvalue>
+  </customvalues>
+</customlist>

@@ -1,0 +1,32 @@
+<customlist scriptid="customlist_lis_destino">
+  <description></description>
+  <isinactive>F</isinactive>
+  <isordered>T</isordered>
+  <name>Destino</name>
+  <customvalues>
+    <customvalue scriptid="val_2209840_6910621_sb1_406">
+      <isinactive>F</isinactive>
+      <value>Valencia</value>
+    </customvalue>
+    <customvalue scriptid="val_2209841_6910621_sb1_937">
+      <isinactive>F</isinactive>
+      <value>Puerto Cabello</value>
+    </customvalue>
+    <customvalue scriptid="val_2209842_6910621_sb1_147">
+      <isinactive>F</isinactive>
+      <value>San Joaquin</value>
+    </customvalue>
+    <customvalue scriptid="val_2209843_6910621_sb1_386">
+      <isinactive>F</isinactive>
+      <value>Maracay</value>
+    </customvalue>
+    <customvalue scriptid="val_2209844_6910621_sb1_274">
+      <isinactive>F</isinactive>
+      <value>Miranda</value>
+    </customvalue>
+    <customvalue scriptid="val_2209845_6910621_sb1_449">
+      <isinactive>F</isinactive>
+      <value>Caracas</value>
+    </customvalue>
+  </customvalues>
+</customlist>

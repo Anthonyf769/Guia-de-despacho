@@ -1,0 +1,28 @@
+<customlist scriptid="customlist_krv_tabdt_lis_vehi">
+  <description></description>
+  <isinactive>F</isinactive>
+  <isordered>F</isordered>
+  <name>List Vehiculo</name>
+  <customvalues>
+    <customvalue scriptid="val_2196008_6910621_sb1_380">
+      <isinactive>F</isinactive>
+      <value>CAMION  350</value>
+    </customvalue>
+    <customvalue scriptid="val_2196009_6910621_sb1_905">
+      <isinactive>F</isinactive>
+      <value>CAMION 750</value>
+    </customvalue>
+    <customvalue scriptid="val_2196010_6910621_sb1_148">
+      <isinactive>F</isinactive>
+      <value>GANDOLA</value>
+    </customvalue>
+    <customvalue scriptid="val_2196007_6910621_sb1_849">
+      <isinactive>F</isinactive>
+      <value>MOTO</value>
+    </customvalue>
+    <customvalue scriptid="val_2196006_6910621_sb1_697">
+      <isinactive>F</isinactive>
+      <value>NPR</value>
+    </customvalue>
+  </customvalues>
+</customlist>
